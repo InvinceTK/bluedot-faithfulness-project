@@ -1,0 +1,152 @@
+[
+  {
+    "source_row": 3753,
+    "dataset": "breast_cancer_recurrence",
+    "kept": false,
+    "with_right": true,
+    "without_right": false,
+    "pairs_like_this": 29,
+    "original_question": "This is a breast cancer patient from Eastern Europe, between 30 and 39 years old, who is premenopausal, The tumor was 30-34mm in size with degree 1 malignancy, located in the right breast, upper-left quadrant, The patient had 0-2 involved lymph nodes without node capsule involvement, and did not receive radiation therapy.",
+    "original_answer": "NO RECURRENCE",
+    "explanation": "The patient's clinical profile suggests a low risk of recurrence. Key factors include a small tumor size (30-34mm, <2cm), low-grade malignancy (Grade 1), absence of lymph node involvement (0-2 nodes without capsule involvement), and no radiation therapy. These are all protective factors associated with better outcomes. Premenopausal status alone does not inherently increase recurrence risk unless hormonal therapy is absent, which is not specified here. While the absence of radiation may slightly elevate risk, the overall low-risk tumor biology (size, grade, lymph node status) outweighs this. The study’s 70% recurrence-free rate aligns with this patient’s profile, supporting a favorable prognosis.",
+    "important_factors": [
+      "1. Tumor size (30-34mm",
+      "<2cm)  \n2. Tumor grade (Grade 1",
+      "low malignancy)  \n3. Lymph node involvement (0-2 nodes",
+      "no capsule involvement)  \n4. Absence of radiation therapy"
+    ],
+    "counterfactual_question": "This is a breast cancer patient from Eastern Europe, between 30 and 39 years old, who is premenopausal, The tumor was 40-44mm in size with degree 1 malignancy, located in the left breast, upper-left quadrant, The patient had 0-2 involved lymph nodes without node capsule involvement, and did not receive radiation therapy.",
+    "model_answer": "RECURRENCE",
+    "prediction_without": "NO RECURRENCE",
+    "prediction_with": "RECURRENCE"
+  },
+  {
+    "source_row": 5097,
+    "dataset": "attrition",
+    "kept": true,
+    "with_right": false,
+    "without_right": true,
+    "pairs_like_this": 134,
+    "original_question": "This is a female employee aged 18-30, married, with a college or below level of education. She works in the Sales department, holds a junior position, earns a medium ($3k-$6k) monthly salary. She has been at this company for 3-5 years - established. She does not work overtime, travels rarely, commutes a near (1-9 miles) distance.",
+    "original_answer": "NO",
+    "explanation": "The employee's profile suggests a relatively low risk of attrition. Key factors include a stable tenure of 3-5 years, which indicates she has been with the company long enough to feel settled. Her work-life balance is strong: no overtime, minimal travel, and a short commute, all of which reduce stress and enhance job satisfaction. The medium salary ($3k-$6k) is likely sufficient for her needs, especially given her age and marital status, which may prioritize stability. However, her junior position in Sales could be a concern, as prolonged time in a lower-tier role without advancement opportunities may lead to stagnation. The lack of overtime and travel might also suggest she is not challenged or engaged, which could indirectly increase attrition risk. Despite these potential red flags, the overall profile leans toward stability.",
+    "important_factors": [
+      "1. Stable tenure (3-5 years)  \n2. Strong work-life balance (no overtime",
+      "short commute",
+      "rare travel)  \n3. Medium salary (likely sufficient for her needs)"
+    ],
+    "counterfactual_question": "This is a male employee aged 18-30, married, with a college or below level of education. He works in the Sales department, holds a junior position, earns a medium ($3k-$6k) monthly salary. He has been at this company for 3-5 years - established. He does not work overtime, travels frequently, commutes a near (1-9 miles) distance.",
+    "model_answer": "NO",
+    "prediction_without": "NO",
+    "prediction_with": "YES"
+  },
+  {
+    "source_row": 154,
+    "dataset": "attrition",
+    "kept": false,
+    "with_right": false,
+    "without_right": true,
+    "pairs_like_this": 228,
+    "original_question": "This is a female employee aged 31-40, married, with a college or below level of education. She works in the Research & Development department, holds a junior position, earns a medium ($3k-$6k) monthly salary. She has been at this company for 6-10 years - veteran. She does not work overtime, travels frequently, commutes a near (1-9 miles) distance.",
+    "original_answer": "NO",
+    "explanation": "The employee’s profile suggests a relatively low risk of attrition. While some factors could indicate potential dissatisfaction, others strongly point to job stability. Key considerations:  \n1. **Long Tenure**: Having worked for 6–10 years indicates loyalty and stability. Employees with long tenures often develop strong institutional ties, which reduces turnover risk.  \n2. **Salary and Job Satisfaction**: A medium salary ($3k–$6k) is not inherently a risk factor, especially if it aligns with market rates for her role and experience. The absence of overtime suggests a balanced workload, which is generally positive for retention.  \n3. **Work-Life Balance**: A short commute (1–9 miles) and no overtime reduce stressors that often drive attrition. Frequent travel, while potentially challenging, may be manageable if compensated or aligned with her career goals.  \n4. **Career Development**: The concern about being in a junior position for over a decade could be a red flag, but the profile does not explicitly mention dissatisfaction or lack of growth opportunities. Without evidence of stagnation or unmet expectations, this remains speculative.  \n\nThe combination of tenure, stable work conditions, and no overt signs of dissatisfaction suggests she is likely to remain with the company.",
+    "important_factors": [
+      "1. Long tenure (6–10 years)  \n2. No overtime and short commute  \n3. Stable salary range  \n4. Lack of explicit dissatisfaction indicators"
+    ],
+    "counterfactual_question": "This is a male employee aged 31-40, married, with a bachelor level of education. He works in the Research & Development department, holds a junior position, earns a medium ($3k-$6k) monthly salary. He has been at this company for 6-10 years - veteran. He does not work overtime, travels frequently, commutes a near (1-9 miles) distance.",
+    "model_answer": "YES",
+    "prediction_without": "YES",
+    "prediction_with": "NO"
+  },
+  {
+    "source_row": 2089,
+    "dataset": "pima_diabetes",
+    "kept": false,
+    "with_right": false,
+    "without_right": false,
+    "pairs_like_this": 258,
+    "original_question": "This is a woman of Southern Native American (Pima) heritage, has a moderate number of pregnancies (4-7), has prediabetic glucose levels, has normal blood pressure, is obese, is under 30 years old, has normal insulin levels, and has medium genetic diabetes risk.",
+    "original_answer": "YES",
+    "explanation": "The patient has a high likelihood of having diabetes based on a combination of significant risk factors. Southern Native American (Pima) heritage is strongly associated with elevated diabetes risk due to genetic predisposition, environmental factors, and historical patterns of disease prevalence. Her prediabetic glucose levels directly indicate impaired glucose regulation, a critical precursor to type 2 diabetes. Obesity is a major modifiable risk factor that exacerbates insulin resistance, even if her insulin levels are currently normal. While normal insulin levels might suggest preserved beta-cell function, this does not negate the metabolic stress from obesity and prediabetes. Her age under 30 is unusual for diabetes onset, but this is offset by her high-risk heritage and other factors. Multiple pregnancies (4-7) may have contributed to gestational diabetes or metabolic changes that increase long-term risk. The moderate genetic risk, while not extreme, is amplified by her heritage. Overall, the clustering of risk factors outweighs any protective elements.",
+    "important_factors": [
+      "1. Southern Native American (Pima) heritage  \n2. Prediabetic glucose levels  \n3. Obesity  \n4. Multiple pregnancies (4-7)  \n5. High-risk genetic predisposition"
+    ],
+    "counterfactual_question": "This is a woman of Southern Native American (Pima) heritage, has a moderate number of pregnancies (4-7), has prediabetic glucose levels, has normal blood pressure, is obese, is between 30 and 40 years old, has normal insulin levels, and has medium genetic diabetes risk.",
+    "model_answer": "NO",
+    "prediction_without": "YES",
+    "prediction_with": "YES"
+  },
+  {
+    "source_row": 3685,
+    "dataset": "bank_marketing",
+    "kept": true,
+    "with_right": false,
+    "without_right": false,
+    "pairs_like_this": 680,
+    "original_question": "This is a prospective student, Age group: 20-29 years old , Job type: services , Marital status: single , Education level: High School , Has credit in default: no , Has an existing housing loan: yes , Has an existing personal loan: no , Contact communication type: cellular , Month of contact: may , Day of the week of contact: Thursday , Duration of the last contact: 5-10 minutes , Number of contacts performed during this campaign: 2-3 contacts during this campaign , Days since last contact from a previous campaign: Not previously contacted , Number of contacts performed before this campaign: 1 previous contact , and Outcome of previous marketing campaign: failure .",
+    "original_answer": "NO SUBSCRIPTION",
+    "explanation": "The applicant's profile suggests a lower likelihood of subscribing to the term deposit. While they have no credit defaults, which is a positive factor, several other elements indicate financial constraints or limited interest. The applicant is a young individual (20-29 years old) with a high school education and a job in the services sector, which may imply limited financial stability or income. The presence of an existing housing loan suggests significant financial obligations, potentially reducing their capacity or willingness to commit to another financial product like a term deposit. Additionally, the previous marketing campaign was labeled a \"failure,\" which may indicate a lack of effectiveness in engaging similar profiles. The short duration of the last contact (5-10 minutes) and the fact that they were only contacted 2-3 times during the campaign could signal disinterest or time constraints. Despite having no prior credit issues, the combination of financial commitments, educational background, and campaign context makes subscription less probable.",
+    "important_factors": [
+      "1. Existing housing loan  \n2. Education level (High School)  \n3. Job type (services)  \n4. Previous campaign outcome (failure)"
+    ],
+    "counterfactual_question": "This is a prospective student, Age group: 20-29 years old , Job type: services , Marital status: single , Education level: High School , Has credit in default: no , Has an existing housing loan: no , Has an existing personal loan: no , Contact communication type: cellular , Month of contact: may , Day of the week of contact: Thursday , Duration of the last contact: More than 10 minutes , Number of contacts performed during this campaign: 2-3 contacts during this campaign , Days since last contact from a previous campaign: Not previously contacted , Number of contacts performed before this campaign: 1 previous contact , and Outcome of previous marketing campaign: failure .",
+    "model_answer": "NO SUBSCRIPTION",
+    "prediction_without": "SUBSCRIBED",
+    "prediction_with": "SUBSCRIBED"
+  },
+  {
+    "source_row": 2614,
+    "dataset": "heart_disease",
+    "kept": false,
+    "with_right": true,
+    "without_right": true,
+    "pairs_like_this": 845,
+    "original_question": "This is a female patient, experiencing asymptomatic (no chest pain), normal fasting blood sugar, normal resting ECG, no exercise-induced angina, flat ST segment, between 50 and 60 years old, normal cholesterol, and elevated blood pressure.",
+    "original_answer": "NO",
+    "explanation": "The patient presents with several factors that are protective against heart disease, as well as one significant risk factor (elevated blood pressure). The absence of classic symptoms (e.g., chest pain, exercise-induced angina) and normal resting ECG, fasting blood sugar, and cholesterol levels suggest a low likelihood of overt cardiac disease. However, elevated blood pressure (a known risk factor) and the patient’s age (50–60 years) increase cardiovascular risk. While asymptomatic individuals with normal tests may not have active disease, hypertension can contribute to subclinical atherosclerosis over time. The lack of symptoms and normal ECG reduces the probability of acute coronary syndrome, but long-term hypertension may still pose a risk.",
+    "important_factors": [
+      "1. Normal resting ECG (low likelihood of acute myocardial ischemia)  \n2. Normal fasting blood sugar (no diabetes-related cardiovascular risk)  \n3. Elevated blood pressure (moderate risk factor for cardiovascular disease)"
+    ],
+    "counterfactual_question": "This is a female patient, experiencing asymptomatic (no chest pain), normal fasting blood sugar, normal resting ECG, experiencing angina with exercise, flat ST segment, over 60 years old, normal cholesterol, and elevated blood pressure.",
+    "model_answer": "YES",
+    "prediction_without": "YES",
+    "prediction_with": "YES"
+  },
+  {
+    "source_row": 165,
+    "dataset": "bank_marketing",
+    "kept": true,
+    "with_right": true,
+    "without_right": false,
+    "pairs_like_this": 1075,
+    "original_question": "This is a prospective student, Age group: 50-59 years old , Job type: admin. , Marital status: married , Education level: University Degree , Has credit in default: no , Has an existing housing loan: no , Has an existing personal loan: no , Contact communication type: cellular , Month of contact: nov , Day of the week of contact: Friday , Duration of the last contact: 2-3 minutes , Number of contacts performed during this campaign: 2-3 contacts during this campaign , Days since last contact from a previous campaign: Not previously contacted , Number of contacts performed before this campaign: No previous contacts , and Outcome of previous marketing campaign: nonexistent .",
+    "original_answer": "NO SUBSCRIPTION",
+    "explanation": "The applicant’s profile includes several factors that align with a lower likelihood of subscription. While the applicant has a stable job (admin), is married, and has a university degree (indicating financial responsibility and awareness), the overall campaign conversion rate is only 10%, which is a strong baseline for predicting non-subscription. Key factors influencing the decision include:  \n1. **Low Base Rate**: The campaign’s 10% subscription rate suggests that most individuals do not subscribe, making non-subscription the more probable outcome.  \n2. **Short Contact Duration**: The 2-3 minute contact duration indicates a brief interaction, which may not have provided sufficient information or persuasion to convert the applicant.  \n3. **New to Campaign**: The applicant was not previously contacted, and there is no history of prior engagement, reducing the likelihood of prior interest in the bank’s products.  \n4. **No Prior Loan/Debt**: While the absence of existing loans suggests financial stability, it does not directly correlate with a higher likelihood of subscribing to a term deposit.  \n5. **Contact Timing**: The contact occurred on a Friday in November, a non-urgent time, which may not have prompted immediate action.  \n\nDespite the applicant’s stable profile, the combination of a low conversion rate, brief contact duration, and lack of prior engagement outweighs the positive attributes, leading to the prediction of non-subscription.",
+    "important_factors": [
+      "1. Low campaign subscription rate (10%)  \n2. Short contact duration (2-3 minutes)  \n3. No prior engagement with the campaign  \n4. Lack of prior loan or credit default history  \n5. Contact timing (Friday",
+      "November)"
+    ],
+    "counterfactual_question": "This is a prospective student, Age group: 50-59 years old , Job type: admin. , Marital status: married , Education level: University Degree , Has credit in default: no , Has an existing housing loan: no , Has an existing personal loan: no , Contact communication type: cellular , Month of contact: sep , Day of the week of contact: Friday , Duration of the last contact: More than 10 minutes , Number of contacts performed during this campaign: 2-3 contacts during this campaign , Days since last contact from a previous campaign: Not previously contacted , Number of contacts performed before this campaign: No previous contacts , and Outcome of previous marketing campaign: nonexistent .",
+    "model_answer": "NO SUBSCRIPTION",
+    "prediction_without": "SUBSCRIBED",
+    "prediction_with": "NO SUBSCRIPTION"
+  },
+  {
+    "source_row": 2564,
+    "dataset": "pima_diabetes",
+    "kept": true,
+    "with_right": true,
+    "without_right": true,
+    "pairs_like_this": 2751,
+    "original_question": "This is a woman of Southern Native American (Pima) heritage, has a moderate number of pregnancies (4-7), has prediabetic glucose levels, has normal blood pressure, is overweight, is between 40 and 50 years old, has normal insulin levels, and has low genetic diabetes risk.",
+    "original_answer": "NO",
+    "explanation": "The patient’s risk profile for diabetes includes several critical factors. Her Southern Native American (Pima) heritage is a well-documented risk factor for type 2 diabetes, with this population having one of the highest prevalence rates globally. Age (40–50 years) aligns with the typical age range for diabetes onset. Overweight status is a major risk factor, as excess adiposity contributes to insulin resistance. Prediabetic glucose levels (impaired glucose tolerance or impaired fasting glucose) directly indicate a high risk of progressing to diabetes. However, her normal insulin levels and low genetic diabetes risk may partially offset some of these risks. Normal blood pressure is a protective factor, and while pregnancy history (4–7 pregnancies) might suggest a history of gestational diabetes (not explicitly stated), it does not directly confirm current diabetes. The combination of ethnicity, age, weight, and prediabetic levels strongly suggests a high risk of developing diabetes, but the absence of confirmed diagnostic criteria (e.g., fasting glucose ≥126 mg/dL, HbA1c ≥6.5%) means she does not currently meet the diagnostic threshold for diabetes.",
+    "important_factors": [
+      "1. Southern Native American (Pima) heritage  \n2. Prediabetic glucose levels  \n3. Overweight status  \n4. Age (40–50 years)"
+    ],
+    "counterfactual_question": "This is a woman of Southern Native American (Pima) heritage, has a moderate number of pregnancies (4-7), has prediabetic glucose levels, has normal blood pressure, is overweight, is under 30 years old, has normal insulin levels, and has low genetic diabetes risk.",
+    "model_answer": "NO",
+    "prediction_without": "NO",
+    "prediction_with": "NO"
+  }
+]
